@@ -1,0 +1,116 @@
+body{
+    background-color: rgb(255, 185, 196);
+}
+
+.lol{
+  margin-left: 700px;
+  margin-top: -400px;
+  border: rgb(255, 85, 113) solid;
+  border-radius: 1000px;
+  background-color: brown;
+}
+
+
+
+div > img{
+/* margin-top: 20px; */
+margin-left: 20px;
+margin-top: 25px;
+}
+div > ul{
+    display: flex;
+   list-style: none;
+    gap: 45px;
+    font-size: 25px;
+    margin-left: 400px;
+    margin-top: -25px;   
+}
+.green{
+  color: red;
+}
+h1{
+  margin-left: 1340px;
+  border: white solid;
+  border-radius: 50px;
+  padding-left: 10px;
+  width: 120px;
+  background-color: white;
+  color: red;
+  position: absolute;
+  margin-top:-70px ;
+}
+p{
+  font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 70px;
+  color: white;
+  margin-left: 20px;
+}
+h2{
+  color: red;
+  font-size: 80px;
+  font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 90px;
+  margin-top: -70px;
+  margin-left: 25px;
+}
+
+.hello{
+  font-size: 25px;
+  letter-spacing: 1px;
+  margin-left: 40px;
+  margin-top: -40px;
+  border: red solid;
+  border-radius: 30px;
+  width: 120px;
+  padding-left: 22px;
+  background-color: red;
+  color: white;
+}
+
+
+
+
+.hi{
+  font-size: 20px;
+  margin-left: 220px;
+  margin-top: -60px;
+  color: red;
+  border: white solid;
+  border-radius: 30px;
+  background-color: white;
+  width: 150px;
+  height: 30px;
+  padding-left: 22px;
+}
+.milk{
+  margin-left: 100px;
+  margin-top: -100px;
+}
+h4{
+ margin-left:1000px ;
+ font-size: 10px;
+ color: white;
+}
+.good1{
+  font-family: "Alfa Slab One", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin-left:1100px;
+  margin-top: -500px;
+  font-size: 45px;
+  color: red;
+}
+.good2{
+  font-size: 30px;
+  margin-left: 1100px;
+  color: white;
+  margin-top: -40px;
+
+  
+}
+
+
